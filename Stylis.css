@@ -1,0 +1,417 @@
+/* ========== RESET ========== */
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    line-height: 1.15;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Ubuntu', sans-serif;
+    overflow-x: hidden;
+}
+
+img, picture, video, svg {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+input, button, textarea, select {
+    font: inherit;
+    color: inherit;
+}
+
+button {
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+a {
+    color: inherit;
+    text-decoration: inherit;
+}
+
+ul, ol {
+    list-style: none;
+}
+
+h4, h5, h6 {
+    font-size: inherit;
+    font-weight: inherit;
+}
+
+p, h1, h2, h3, h4, h5, h6 {
+    overflow-wrap: break-word;
+}
+
+/* ========== UTILIDADES ========== */
+.container {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 0 20px;
+    width: 100%;
+}
+
+/* ========== BARRA NEGRA SUPERIOR ========== */
+.black {
+    background-color: #000;
+    width: 100%;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+body {
+    background-color: #fff;
+}
+
+.superior {
+    color: #fff;
+    text-align: center;
+    font-size: 12px;
+}
+
+.superior u {
+    cursor: pointer;
+}
+
+/* ========== NAVEGACIÓN ========== */
+.barra_nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 1240px;
+    height: 48px;
+    margin-top: 62px;
+    margin-left: 100px;
+    gap: 40px;
+    margin-top: 10px;
+}
+
+.titulo_principal {
+    font-family: 'Lilita One', cursive;
+    font-size: 32px;
+    color: #000;
+}
+
+.menu {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.menu button {
+    font-size: 16px;
+    padding: 5px;
+    transition: font-weight 0.3s;
+}
+
+.menu button:hover {
+    font-weight: bold;
+}
+
+.buscador {
+    display: flex;
+    align-items: center;
+    background-color: #f0f0f0;
+    border-radius: 62px;
+    padding: 10px 16px;
+    gap: 10px;
+    flex-grow: 1;
+    max-width: 400px;
+}
+
+.buscador input {
+    border: none;
+    background: transparent;
+    outline: none;
+    font-size: 16px;
+    width: 100%;
+}
+
+.iconos {
+    display: flex;
+    gap: 20px;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.Cabezera {
+    background-color: #F2F0F1;
+    padding: 40px 20px;
+}
+
+.contenedor_hero {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    width: 100%;
+    gap: 40px;
+    padding-left: 80px;
+}
+
+.columna_texto {
+    flex: 1;
+    max-width: 600px;
+}
+
+.columna_imagen {
+    flex: 2;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    overflow: visible;
+    width: 100%;
+}
+
+.Imagenes{
+  position: relative;
+  width: 100%;
+  display: flex;
+  justify-content: flex-end; /* empuja la imagen a la derecha */
+  align-items: center;
+  margin-left: 0; /* quita el -100px */
+  overflow: hidden; /* recorta si sobra */
+}
+
+/* Foto pareja */
+.Imagenes .img1{
+  width: 100%;
+  max-width: 520px;     /* ajusta este valor al tamaño que quieres */
+  height: auto;
+  display: block;
+
+  /* Si necesitas "recortar" para encajar como banner */
+  aspect-ratio: 1 / 1;  /* opcional: fuerza proporción, ajusta si necesitas */
+  object-fit: cover;
+  object-position: right center; /* lo más importante: pega el encuadre a la derecha */
+}
+
+.Imagenes .img2,
+.Imagenes .img3 {
+    position: absolute;
+    width: 80px;
+    height: auto;
+}
+
+.Imagenes .img2 {
+    top: 10%;
+    right: 5%;
+}
+
+.Imagenes .img3 {
+    top: 45%;
+    left: 5%;
+}
+
+.Texto_cab h2 {
+    font-family: 'Lilita One', cursive;
+    font-size: 64px;      
+    line-height: 64px;      
+    max-width: 577px;       
+}
+
+.Precio h2 {
+    font-family: 'Lilita One', cursive;
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+
+.Texto_cab p {
+    font-family: 'Ubuntu', sans-serif;
+    font-size: 16px;
+    color: rgba(0, 0, 0, 0.6);
+    margin-bottom: 30px;
+    line-height: 1.5;
+}
+
+.Texto_cab button {
+    width: 210px;
+    height: 52px;
+    border-radius: 62px;
+    font-size: 16px;
+    color: #fff;
+    background-color: #000;
+    margin-bottom: 40px;
+    transition: transform 0.2s;
+}
+
+.Texto_cab button:hover {
+    transform: scale(1.05);
+}
+
+.Precio {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 30px;
+    align-items: flex-end;
+}
+
+.Precio > div {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.Precio p {
+    margin: 0;
+    font-family: 'Ubuntu', sans-serif;
+    font-size: 14px;
+    color: rgba(0, 0, 0, 0.6);
+    line-height: 1;
+}
+
+.rayita {
+    width: 0.2rem;
+    height: 50px;
+    background-color: rgba(0, 0, 0, 0.2);
+    align-self: center;
+}
+
+.logos {
+    background-color: #000;
+    width: 100%;
+    height: 122px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+}
+
+.title {
+    font-family: 'Lilita One', cursive;
+    font-size: 48px;
+    color: #000;
+    text-align: center;
+    margin-top: 30px;
+}
+
+.wear {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    margin-top: 60px;
+    justify-content: center;
+    flex-wrap: wrap;
+    position: relative;
+    padding-bottom: 60px;
+}
+
+.wear p {
+    font-family: 'Lilita One', cursive;
+    margin-top: 10px;
+}
+
+.wear button {
+    color: #000;
+    background-color: #fff;
+    border-radius: 62px;
+    margin: 30px auto 40px auto;
+    padding: 12px 24px;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: -20px;
+    border: 1px solid #a19c9c;
+}
+
+@media (max-width: 700px){
+.Clothes2{ grid-template-columns: 1fr; }
+}
+
+
+.Clothes2{
+    background-color: #F0F0F0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    min-height: 866px;
+    padding: 40px;
+    margin: 40px auto;
+    border-radius: 40px;
+    max-width: 1240px;
+}
+
+.Clothes1 {
+        font-family: 'Lilita One', cursive;
+        text-align: center;
+        font-size: 48px;
+
+}
+
+.Clothes {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);  
+    gap: 20px;
+    justify-items: center;
+    justify-content: center;
+    padding: 0;
+    margin: 20px auto;
+    max-width: 800px;
+}
+
+.Clothes img {
+    height: 289px;
+    width: auto;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.happy1 {
+        font-family: 'Lilita One', cursive;
+        text-align: center;
+        font-size: 48px;
+}
+
+.happy2 {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 40px;
+}
+
+.about {
+    background-color: #000;
+    color: #fff;
+    max-width: 1441px;
+    width: 100%;
+    height: 150px;
+    border-radius: 18px;
+
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.message{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    border: 1px solid #ccc;
+    background-color: #fff;
+    border-radius: 12px;
+    padding: 10px 14px;
+}
+
+.message input{
+    border: none;
+    outline: none;
+    flex: 1;
+}
+
+.little_button {
+    
+}
+
+
